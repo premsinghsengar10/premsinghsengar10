@@ -1,122 +1,141 @@
-# Hi 👋, I'm Prem Singh Sengar
 
-🚀 Backend Java Developer | Software Trainee | Spring Boot Enthusiast  
+<h1 align="center">Hi 👋, I'm Prem Singh Sengar</h1>
 
-I am a backend-focused software engineer with hands-on experience in building scalable, maintainable, and secure server-side applications using **Java and Spring Boot**. I have worked on enterprise-level systems, REST APIs, database-driven applications, and collaborative development in large codebases.
+<h3 align="center">
+  Software Engineer | Backend Development | Python | Cloud & Distributed Systems
+</h3>
+
+<p align="center">
+  Building scalable backend applications, enterprise solutions and AI-powered systems.
+</p>
+
+<p align="center">
+  <a href="mailto:premsinghsengar10@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/premsingh-10">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 💼 Software Trainee working in **Manhattan Associates**
-- ☕ Strong foundation in **Java & Spring Boot**
-- 🧩 Experience with **end-to-end backend flows** (Controller → Service → Validation → User Exit → DB)
-- 🔐 Worked with authentication, authorization, and role-based access
-- 📊 Comfortable with logs, debugging, and production issue analysis
-- 🌱 Currently learning **system design, performance optimization, and data engineering**
+- 💼 Software Engineer with experience in enterprise software, backend development and cloud data engineering.
+- 🏢 Worked with **Harmoniq Creatives, Manhattan Associates and A.P. Moller–Maersk**.
+- 🐍 Building backend applications using **Python, FastAPI and REST APIs**.
+- ⚙️ Interested in microservices, distributed systems, databases and system design.
+- ☁️ Experienced with Microsoft Azure, Azure Data Factory, Databricks and Docker.
+- 🤖 Exploring AI integration and intelligent software applications.
+- 🧠 Solved **600+ problems on LeetCode**.
+- 🏆 Ranked **146 among 20,000+ participants** in Newton School's CodeRush 2023.
+- 🎯 Continuously learning and building scalable software solutions.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
-### Backend
-- **Java**
-- **Spring Boot**
-- Spring MVC
-- RESTful APIs
-- Hibernate / JPA
-- Microservice-ready architecture
+### Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,js" />
+</p>
 
-### Frontend (Basic Working Knowledge)
-- React
-- Bootstrap
-- Tailwind CSS
+### Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,django,spring" />
+</p>
 
-### Database
-- MongoDB
-- MySQL
+### Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=react,html,css" />
+</p>
 
-### Tools & Platforms
-- Git & GitHub
-- Gradle
-- IntelliJ IDEA
-- Postman
-- ElasticSearch (log tracing & debugging)
-- Linux / MacOS terminal
+### Databases & Messaging
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,rabbitmq" />
+</p>
 
----
+### Cloud, DevOps & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=azure,docker,linux,git,github,bitbucket" />
+</p>
 
-## 🧩 Architecture & Concepts
-
-- Layered Architecture (Controller, Service, Repository)
-- DTO & Model separation
-- Validation & User Exit handling
-- Exception handling & custom error controllers
-- Logging & tracing (Elastic logs)
-- Clean code & modular design
+**Core Concepts:** REST APIs • Microservices • Distributed Systems •
+Object-Oriented Programming • Data Structures & Algorithms •
+DBMS • Operating Systems • Networking • Application Security
 
 ---
 
-## 💼 Projects
+## 💼 Professional Experience
 
-### 🔹 Warehouse Management System (Enterprise Project)
-- Developed backend features for shipping, loading, and manifest flows
-- Worked with Spring Boot controllers, services, validations, and user exits
-- Debugged production issues using logs and trace IDs
-- Improved data consistency and request validation
-
-**Tech:** Java, Spring Boot, Gradle, MongoDB
+| Organization | Role | Focus |
+|---|---|---|
+| Harmoniq Creatives | Frontend UI-UX Developer | React, FastAPI, workflow automation, API integrations |
+| Manhattan Associates | Software Engineer Intern | Enterprise WMS, Python, FastAPI, RabbitMQ, SQL |
+| A.P. Moller–Maersk | Data & AI Engineer Intern | Azure, Databricks, Spark, Data Engineering, AI |
 
 ---
 
-### 🔹 HR Automation System
-- Role-based login for Admin & Employees
-- Employee data management (personal, job, performance, leave)
-- Secure REST APIs with proper validations
+## 🚀 Featured Projects
 
-**Tech:** Java / Node.js, React, MongoDB
+### 1. AI-Powered Dynamic Pricing Engine
+**Python • FastAPI • PostgreSQL • SQLAlchemy • RabbitMQ**
 
----
+- Developed REST APIs and database models for product and pricing management.
+- Implemented asynchronous processing using RabbitMQ.
+- Processed 10,000+ daily market signals across 50+ product categories.
+- Applied Docker, Linux, networking and API security concepts.
 
-### 🔹 AI Fraud Detection System
-- Backend service to analyze transactions and detect fraud
-- Stored transaction history and generated insights
-- Built APIs consumed by a React dashboard
+### 2. Supply Chain Disruption Predictor
+**Python • FastAPI • SQL • Docker • AI**
 
-**Tech:** Python (Flask), MongoDB, OpenAI API
-
----
-
-### 🔹 Data Engineering Practice Projects
-- Analytics Dashboard (local setup)
-- Data Quality checks
-- Real-time processing with Kafka & Spark (local)
+- Built data pipelines to process 1M+ daily logistics records.
+- Identified anomalies across supply chain routes.
+- Developed FastAPI endpoints to expose disruption-risk insights.
+- Integrated a React dashboard for data visualization.
 
 ---
 
-## 📊 GitHub Stats
+## 🏆 Achievements
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=premsinghsengar10&show_icons=true&theme=default)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=premsinghsengar10&layout=compact&theme=default)
-
----
-
-## 📫 Connect With Me
-
-- 💼 LinkedIn: [https://linkedin.com/in/your-link](https://www.linkedin.com/in/prem-singh-sengar-45303a228/)
-- 📧 Email: premsinghsengar21@gmail.com
+- Ranked 146 / 20,000+ participants in CodeRush 2023 – Newton School.
+- Solved 600+ problems on LeetCode.
+- Reduced ETL execution time by 70% using Azure Databricks and Spark at Maersk.
+- Developed enterprise workflow solutions across WMS modules.
 
 ---
 
-## ⭐ What I Value
+## 📊 GitHub Statistics
 
-- Clean & readable code
-- Strong backend fundamentals
-- Learning through real-world systems
-- Writing maintainable and scalable services
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=premsingh-10&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=premsingh-10&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=premsingh-10&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
-✨ *Open to backend Java opportunities and challenging problem-solving roles.*
+## 🤝 Let's Connect
 
+I'm always interested in discussing software engineering, backend architecture,
+distributed systems, cloud technologies and AI-powered applications.
+
+<p align="center">
+  <a href="mailto:premsinghsengar10@gmail.com">
+    <img src="https://img.shields.io/badge/Email-premsinghsengar10%40gmail.com-red?style=flat-square&logo=gmail" />
+  </a>
+  <a href="https://github.com/premsingh-10">
+    <img src="https://img.shields.io/badge/GitHub-Prem%20Singh%20Sengar-black?style=flat-square&logo=github" />
+  </a>
+</p>
+
+<p align="center">
+  <i>Building. Learning. Improving. One commit at a time. 🚀</i>
+</p>
